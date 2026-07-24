@@ -1,0 +1,719 @@
+[
+  {
+    "id": "dl_001",
+    "name": "星海广场",
+    "city": "大连",
+    "category": "自然景观",
+    "activity_type": "步行观光",
+    "indoor_outdoor": "室外",
+    "physical_demand": "高",
+    "physical_demand_score": 0.8,
+    "crowd_level": "高",
+    "crowd_level_score": 0.9,
+    "budget_level": "免费",
+    "budget_score": 0.0,
+    "duration_minutes": 60,
+    "time_cost_score": 0.33,
+    "rest_score": 0.25,
+    "tags": [
+      "地标",
+      "适合拍照",
+      "海景",
+      "室外",
+      "免费",
+      "夜景",
+      "排队风险"
+    ],
+    "suitable_emotions": [
+      "excited",
+      "curious",
+      "sentimental"
+    ],
+    "avoid_when": [
+      "怕晒",
+      "不想排队",
+      "怕拥挤",
+      "不适合雨天"
+    ],
+    "description": "大连代表性海滨城市广场，适合看海、拍照和夜景。"
+  },
+  {
+    "id": "dl_002",
+    "name": "星海公园",
+    "city": "大连",
+    "category": "自然景观",
+    "activity_type": "海滨散步",
+    "indoor_outdoor": "室外",
+    "physical_demand": "高",
+    "physical_demand_score": 0.6,
+    "crowd_level": "中",
+    "crowd_level_score": 0.55,
+    "budget_level": "免费",
+    "budget_score": 0.0,
+    "duration_minutes": 70,
+    "time_cost_score": 0.39,
+    "rest_score": 0.55,
+    "tags": [
+      "海景",
+      "自然风光",
+      "适合拍照",
+      "室外",
+      "免费",
+      "慢节奏"
+    ],
+    "suitable_emotions": [
+      "relaxed",
+      "content",
+      "sentimental"
+    ],
+    "avoid_when": [
+      "怕晒",
+      "不想走太多路",
+      "不适合雨天"
+    ],
+    "description": "老牌海滨公园，适合慢慢散步、看海和停留休息。"
+  },
+  {
+    "id": "dl_003",
+    "name": "老虎滩海洋公园",
+    "city": "大连",
+    "category": "主题乐园",
+    "activity_type": "动物观赏",
+    "indoor_outdoor": "混合",
+    "physical_demand": "高",
+    "physical_demand_score": 0.9,
+    "crowd_level": "高",
+    "crowd_level_score": 0.9,
+    "budget_level": "高",
+    "budget_score": 0.9,
+    "duration_minutes": 180,
+    "time_cost_score": 1.0,
+    "rest_score": 0.35,
+    "tags": [
+      "亲子",
+      "科普",
+      "热闹",
+      "高步行",
+      "排队风险",
+      "雨天友好"
+    ],
+    "suitable_emotions": [
+      "excited",
+      "curious",
+      "hopeful"
+    ],
+    "avoid_when": [
+      "不想排队",
+      "不想走太多路",
+      "预算紧张",
+      "怕拥挤"
+    ],
+    "description": "以海洋动物展示和表演为主的大型主题公园。"
+  },
+  {
+    "id": "dl_004",
+    "name": "大连森林动物园",
+    "city": "大连",
+    "category": "主题乐园",
+    "activity_type": "动物观赏",
+    "indoor_outdoor": "室外",
+    "physical_demand": "高",
+    "physical_demand_score": 0.95,
+    "crowd_level": "中",
+    "crowd_level_score": 0.6,
+    "budget_level": "中",
+    "budget_score": 0.55,
+    "duration_minutes": 180,
+    "time_cost_score": 1.0,
+    "rest_score": 0.25,
+    "tags": [
+      "亲子",
+      "自然风光",
+      "高步行",
+      "室外",
+      "科普"
+    ],
+    "suitable_emotions": [
+      "curious",
+      "excited",
+      "hopeful"
+    ],
+    "avoid_when": [
+      "不想走太多路",
+      "不想高强度",
+      "怕晒",
+      "不适合雨天"
+    ],
+    "description": "山地型动物园，动物种类丰富但步行和上下坡较多。"
+  },
+  {
+    "id": "dl_005",
+    "name": "棒棰岛",
+    "city": "大连",
+    "category": "自然景观",
+    "activity_type": "海滨散步",
+    "indoor_outdoor": "室外",
+    "physical_demand": "高",
+    "physical_demand_score": 0.75,
+    "crowd_level": "中",
+    "crowd_level_score": 0.55,
+    "budget_level": "中",
+    "budget_score": 0.55,
+    "duration_minutes": 120,
+    "time_cost_score": 0.67,
+    "rest_score": 0.4,
+    "tags": [
+      "海景",
+      "自然风光",
+      "适合拍照",
+      "浪漫",
+      "室外"
+    ],
+    "suitable_emotions": [
+      "relaxed",
+      "sentimental",
+      "content"
+    ],
+    "avoid_when": [
+      "怕晒",
+      "不适合雨天",
+      "预算紧张"
+    ],
+    "description": "海岸风景和园林环境结合的景区，适合看海和拍照。"
+  },
+  {
+    "id": "dl_006",
+    "name": "东港威尼斯水城",
+    "city": "大连",
+    "category": "商业街区",
+    "activity_type": "步行观光",
+    "indoor_outdoor": "室外",
+    "physical_demand": "中",
+    "physical_demand_score": 0.55,
+    "crowd_level": "中",
+    "crowd_level_score": 0.55,
+    "budget_level": "低",
+    "budget_score": 0.25,
+    "duration_minutes": 90,
+    "time_cost_score": 0.5,
+    "rest_score": 0.45,
+    "tags": [
+      "适合拍照",
+      "浪漫",
+      "夜景",
+      "热闹",
+      "室外"
+    ],
+    "suitable_emotions": [
+      "sentimental",
+      "excited",
+      "curious"
+    ],
+    "avoid_when": [
+      "怕晒",
+      "不想走太多路",
+      "不适合雨天"
+    ],
+    "description": "欧式水城风格街区，适合拍照、夜景和轻松散步。"
+  },
+  {
+    "id": "dl_007",
+    "name": "俄罗斯风情街",
+    "city": "大连",
+    "category": "商业街区",
+    "activity_type": "购物逛街",
+    "indoor_outdoor": "室外",
+    "physical_demand": "中",
+    "physical_demand_score": 0.5,
+    "crowd_level": "中",
+    "crowd_level_score": 0.55,
+    "budget_level": "低",
+    "budget_score": 0.25,
+    "duration_minutes": 60,
+    "time_cost_score": 0.33,
+    "rest_score": 0.35,
+    "tags": [
+      "历史文化",
+      "购物",
+      "适合拍照",
+      "热闹",
+      "新鲜感"
+    ],
+    "suitable_emotions": [
+      "curious",
+      "nostalgic",
+      "excited"
+    ],
+    "avoid_when": [
+      "不想购物",
+      "怕晒",
+      "不适合雨天"
+    ],
+    "description": "保留异国风格建筑的街区，适合短时间逛街和拍照。"
+  },
+  {
+    "id": "dl_008",
+    "name": "中山广场",
+    "city": "大连",
+    "category": "人文历史",
+    "activity_type": "文化参观",
+    "indoor_outdoor": "室外",
+    "physical_demand": "低",
+    "physical_demand_score": 0.2,
+    "crowd_level": "中",
+    "crowd_level_score": 0.4,
+    "budget_level": "免费",
+    "budget_score": 0.0,
+    "duration_minutes": 40,
+    "time_cost_score": 0.22,
+    "rest_score": 0.45,
+    "tags": [
+      "历史文化",
+      "地标",
+      "适合拍照",
+      "低步行",
+      "免费"
+    ],
+    "suitable_emotions": [
+      "nostalgic",
+      "curious",
+      "content"
+    ],
+    "avoid_when": [
+      "怕晒",
+      "不适合雨天"
+    ],
+    "description": "大连老城区代表性广场，周边历史建筑集中。"
+  },
+  {
+    "id": "dl_009",
+    "name": "大连博物馆",
+    "city": "大连",
+    "category": "博物馆展馆",
+    "activity_type": "室内参观",
+    "indoor_outdoor": "室内",
+    "physical_demand": "低",
+    "physical_demand_score": 0.2,
+    "crowd_level": "低",
+    "crowd_level_score": 0.2,
+    "budget_level": "免费",
+    "budget_score": 0.0,
+    "duration_minutes": 90,
+    "time_cost_score": 0.5,
+    "rest_score": 0.6,
+    "tags": [
+      "室内",
+      "历史文化",
+      "科普",
+      "避晒",
+      "雨天友好",
+      "低步行",
+      "免费"
+    ],
+    "suitable_emotions": [
+      "curious",
+      "anxious",
+      "relaxed",
+      "nostalgic"
+    ],
+    "avoid_when": [
+      "怕无聊",
+      "不想室内"
+    ],
+    "description": "展示大连城市历史与文化的室内博物馆，适合避晒和雨天。"
+  },
+  {
+    "id": "dl_010",
+    "name": "大连自然博物馆",
+    "city": "大连",
+    "category": "博物馆展馆",
+    "activity_type": "室内参观",
+    "indoor_outdoor": "室内",
+    "physical_demand": "低",
+    "physical_demand_score": 0.2,
+    "crowd_level": "低",
+    "crowd_level_score": 0.2,
+    "budget_level": "免费",
+    "budget_score": 0.0,
+    "duration_minutes": 90,
+    "time_cost_score": 0.5,
+    "rest_score": 0.6,
+    "tags": [
+      "室内",
+      "科普",
+      "亲子",
+      "避晒",
+      "雨天友好",
+      "低步行",
+      "免费"
+    ],
+    "suitable_emotions": [
+      "curious",
+      "relaxed",
+      "content"
+    ],
+    "avoid_when": [
+      "怕无聊",
+      "不想室内"
+    ],
+    "description": "以自然科学展陈为主的博物馆，适合轻松参观和亲子游。"
+  },
+  {
+    "id": "dl_011",
+    "name": "圣亚海洋世界",
+    "city": "大连",
+    "category": "主题乐园",
+    "activity_type": "动物观赏",
+    "indoor_outdoor": "室内",
+    "physical_demand": "中",
+    "physical_demand_score": 0.55,
+    "crowd_level": "高",
+    "crowd_level_score": 0.9,
+    "budget_level": "高",
+    "budget_score": 0.9,
+    "duration_minutes": 150,
+    "time_cost_score": 0.83,
+    "rest_score": 0.45,
+    "tags": [
+      "亲子",
+      "科普",
+      "室内",
+      "雨天友好",
+      "排队风险"
+    ],
+    "suitable_emotions": [
+      "excited",
+      "curious",
+      "hopeful"
+    ],
+    "avoid_when": [
+      "不想排队",
+      "预算紧张",
+      "怕拥挤"
+    ],
+    "description": "室内海洋主题场馆，适合亲子和海洋动物观赏。"
+  },
+  {
+    "id": "dl_012",
+    "name": "莲花山观景台",
+    "city": "大连",
+    "category": "自然景观",
+    "activity_type": "步行观光",
+    "indoor_outdoor": "室外",
+    "physical_demand": "高",
+    "physical_demand_score": 0.8,
+    "crowd_level": "中",
+    "crowd_level_score": 0.55,
+    "budget_level": "低",
+    "budget_score": 0.25,
+    "duration_minutes": 90,
+    "time_cost_score": 0.5,
+    "rest_score": 0.2,
+    "tags": [
+      "自然风光",
+      "海景",
+      "适合拍照",
+      "高步行",
+      "地标"
+    ],
+    "suitable_emotions": [
+      "excited",
+      "curious",
+      "sentimental"
+    ],
+    "avoid_when": [
+      "不想走太多路",
+      "不想高强度",
+      "怕晒",
+      "不适合雨天"
+    ],
+    "description": "可俯瞰大连城市和海岸线的观景点，体力消耗较高。"
+  },
+  {
+    "id": "dl_013",
+    "name": "滨海路",
+    "city": "大连",
+    "category": "自然景观",
+    "activity_type": "海滨散步",
+    "indoor_outdoor": "室外",
+    "physical_demand": "高",
+    "physical_demand_score": 0.95,
+    "crowd_level": "中",
+    "crowd_level_score": 0.55,
+    "budget_level": "免费",
+    "budget_score": 0.0,
+    "duration_minutes": 120,
+    "time_cost_score": 0.67,
+    "rest_score": 0.2,
+    "tags": [
+      "海景",
+      "自然风光",
+      "适合拍照",
+      "高步行",
+      "室外",
+      "免费"
+    ],
+    "suitable_emotions": [
+      "excited",
+      "curious",
+      "sentimental"
+    ],
+    "avoid_when": [
+      "不想走太多路",
+      "不想高强度",
+      "怕晒",
+      "不适合雨天"
+    ],
+    "description": "沿海风景道路，景色开阔但步行距离和体力消耗较高。"
+  },
+  {
+    "id": "dl_014",
+    "name": "付家庄公园",
+    "city": "大连",
+    "category": "自然景观",
+    "activity_type": "海滨散步",
+    "indoor_outdoor": "室外",
+    "physical_demand": "中",
+    "physical_demand_score": 0.6,
+    "crowd_level": "高",
+    "crowd_level_score": 0.65,
+    "budget_level": "免费",
+    "budget_score": 0.0,
+    "duration_minutes": 80,
+    "time_cost_score": 0.44,
+    "rest_score": 0.55,
+    "tags": [
+      "海景",
+      "自然风光",
+      "热闹",
+      "室外",
+      "免费",
+      "排队风险"
+    ],
+    "suitable_emotions": [
+      "excited",
+      "content",
+      "relaxed"
+    ],
+    "avoid_when": [
+      "怕拥挤",
+      "怕晒",
+      "不适合雨天"
+    ],
+    "description": "临海公园与浴场区域，夏季人流较多。"
+  },
+  {
+    "id": "dl_015",
+    "name": "大连美术馆",
+    "city": "大连",
+    "category": "博物馆展馆",
+    "activity_type": "室内参观",
+    "indoor_outdoor": "室内",
+    "physical_demand": "低",
+    "physical_demand_score": 0.15,
+    "crowd_level": "低",
+    "crowd_level_score": 0.2,
+    "budget_level": "免费",
+    "budget_score": 0.0,
+    "duration_minutes": 60,
+    "time_cost_score": 0.33,
+    "rest_score": 0.55,
+    "tags": [
+      "室内",
+      "历史文化",
+      "安静",
+      "避晒",
+      "雨天友好",
+      "低步行",
+      "免费"
+    ],
+    "suitable_emotions": [
+      "relaxed",
+      "nostalgic",
+      "sentimental"
+    ],
+    "avoid_when": [
+      "怕无聊",
+      "不想室内"
+    ],
+    "description": "位于老建筑中的美术展馆，适合安静参观和避晒。"
+  },
+  {
+    "id": "dl_016",
+    "name": "青泥洼桥商圈",
+    "city": "大连",
+    "category": "商业街区",
+    "activity_type": "购物逛街",
+    "indoor_outdoor": "混合",
+    "physical_demand": "中",
+    "physical_demand_score": 0.7,
+    "crowd_level": "高",
+    "crowd_level_score": 0.85,
+    "budget_level": "中",
+    "budget_score": 0.55,
+    "duration_minutes": 90,
+    "time_cost_score": 0.5,
+    "rest_score": 0.55,
+    "tags": [
+      "购物",
+      "美食",
+      "热闹",
+      "室内",
+      "排队风险",
+      "雨天友好"
+    ],
+    "suitable_emotions": [
+      "excited",
+      "content",
+      "hopeful"
+    ],
+    "avoid_when": [
+      "不想购物",
+      "怕拥挤",
+      "不想排队"
+    ],
+    "description": "大连中心商业区，餐饮和购物选择密集。"
+  },
+  {
+    "id": "dl_017",
+    "name": "西安路商圈",
+    "city": "大连",
+    "category": "商业街区",
+    "activity_type": "购物逛街",
+    "indoor_outdoor": "混合",
+    "physical_demand": "中",
+    "physical_demand_score": 0.5,
+    "crowd_level": "高",
+    "crowd_level_score": 0.85,
+    "budget_level": "中",
+    "budget_score": 0.55,
+    "duration_minutes": 90,
+    "time_cost_score": 0.5,
+    "rest_score": 0.45,
+    "tags": [
+      "购物",
+      "美食",
+      "热闹",
+      "室内",
+      "雨天友好",
+      "排队风险"
+    ],
+    "suitable_emotions": [
+      "excited",
+      "content",
+      "hopeful"
+    ],
+    "avoid_when": [
+      "不想购物",
+      "怕拥挤",
+      "不想排队"
+    ],
+    "description": "大型商业综合体集中区域，适合购物、吃饭和雨天安排。"
+  },
+  {
+    "id": "dl_018",
+    "name": "南山旅游风情街",
+    "city": "大连",
+    "category": "美食休闲",
+    "activity_type": "餐饮休息",
+    "indoor_outdoor": "混合",
+    "physical_demand": "低",
+    "physical_demand_score": 0.2,
+    "crowd_level": "中",
+    "crowd_level_score": 0.45,
+    "budget_level": "中",
+    "budget_score": 0.75,
+    "duration_minutes": 80,
+    "time_cost_score": 0.44,
+    "rest_score": 0.9,
+    "tags": [
+      "美食",
+      "咖啡休息",
+      "慢节奏",
+      "浪漫",
+      "低步行"
+    ],
+    "suitable_emotions": [
+      "tired",
+      "relaxed",
+      "sentimental",
+      "content"
+    ],
+    "avoid_when": [
+      "预算紧张",
+      "不想室内"
+    ],
+    "description": "餐饮与休闲店铺较集中的街区，适合放慢节奏坐一坐。"
+  },
+  {
+    "id": "dl_019",
+    "name": "民主广场咖啡街",
+    "city": "大连",
+    "category": "美食休闲",
+    "activity_type": "餐饮休息",
+    "indoor_outdoor": "混合",
+    "physical_demand": "低",
+    "physical_demand_score": 0.15,
+    "crowd_level": "低",
+    "crowd_level_score": 0.2,
+    "budget_level": "中",
+    "budget_score": 0.65,
+    "duration_minutes": 70,
+    "time_cost_score": 0.39,
+    "rest_score": 0.95,
+    "tags": [
+      "咖啡休息",
+      "安静",
+      "慢节奏",
+      "低步行",
+      "浪漫"
+    ],
+    "suitable_emotions": [
+      "tired",
+      "relaxed",
+      "content",
+      "sentimental"
+    ],
+    "avoid_when": [
+      "预算紧张",
+      "怕无聊"
+    ],
+    "description": "适合喝咖啡、休息和聊天的慢节奏街区。"
+  },
+  {
+    "id": "dl_020",
+    "name": "渔人码头",
+    "city": "大连",
+    "category": "美食休闲",
+    "activity_type": "餐饮休息",
+    "indoor_outdoor": "混合",
+    "physical_demand": "中",
+    "physical_demand_score": 0.45,
+    "crowd_level": "中",
+    "crowd_level_score": 0.55,
+    "budget_level": "中",
+    "budget_score": 0.55,
+    "duration_minutes": 90,
+    "time_cost_score": 0.5,
+    "rest_score": 0.55,
+    "tags": [
+      "海景",
+      "美食",
+      "适合拍照",
+      "浪漫",
+      "夜景"
+    ],
+    "suitable_emotions": [
+      "sentimental",
+      "relaxed",
+      "excited",
+      "content"
+    ],
+    "avoid_when": [
+      "预算紧张",
+      "怕晒",
+      "不适合雨天"
+    ],
+    "description": "临海餐饮和拍照区域，适合傍晚休闲和看海景。"
+  }
+]
